@@ -1,0 +1,10 @@
+services:
+  db:
+    image: postgres:latest
+    container_name: medplus-db
+    environment:
+      POSTGRES_DB: medplus
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 0406eu
+    ports:
+      - "5432:5432"
